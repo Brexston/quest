@@ -24,7 +24,7 @@ export const questLevels: QuestLevel[] = [
     id: 2,
     title: 'ТАЙНИК №2',
     fileName: 'FILE_02.DAT',
-    password: '000000',
+    password: '985348',
     kind: 'code',
     clue: 'Следующее задание можно найти за контейнером с собачкиным кормом. 🐕',
   },
