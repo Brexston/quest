@@ -22,14 +22,15 @@ npm run dev
 
 Кнопка «НАЧАТЬ ЗАНОВО» или открой сайт с `?reset=1`.
 
-## Сборка в docs для GitHub Pages
+## Сборка в docs
 
 ```bash
 npm run build
 rm -rf docs && cp -R dist docs && touch docs/.nojekyll
 ```
 
-В Settings → Pages:
+## GitHub Pages
 
-1. Source: **Deploy from a branch**
-2. Branch: `main` / `/docs`
+В Settings → Pages → Source выбери **GitHub Actions**.
+
+Workflow `.github/workflows/deploy.yml` выкладывает папку `docs/`.
